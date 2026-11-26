@@ -6,7 +6,7 @@ Welcome to the GitHub repository of STUDIFY, a website project developed using W
 
 ## 🌐 Live Website
 
-[Visit STUDIFY]([studifyio.netlify.app/](https://studifyio.netlify.app/?_nf_embed=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzaXRlX2lkIjoiY2YxMDU1NjAtZTA4MC00YzU3LTgyMWUtYzRlZjlmN2M1ODA2IiwicHVycG9zZSI6ImVtYmVkIiwicGFyZW50IjoiaHR0cHM6Ly9hcHAubmV0bGlmeS5jb20iLCJpYXQiOjE3OTU2NzYxMjAsImV4cCI6MTc5NTY3NjQyMH0.FksqnEJv_0iAEk-N2rBIgGN6fvt4qZ9QyRZyDz2E18w))
+[Visit STUDIFY](https://studio83395.wordpress.com/)
 
 ## 📌 About the Project
 
