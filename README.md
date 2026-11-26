@@ -6,7 +6,7 @@ Welcome to the GitHub repository of STUDIFY, a website project developed using W
 
 ## 🌐 Live Website
 
-[Visit STUDIFY](https://studio83395.wordpress.com/)
+[Visit STUDIFY](studifyio.netlify.app/)
 
 ## 📌 About the Project
 
@@ -52,7 +52,7 @@ This repository was created to showcase the STUDIFY website as part of a persona
 
 ## 🔗 Website Link
 
-https://studio83395.wordpress.com/
+studifyio.netlify.app/
 
 ---
 
